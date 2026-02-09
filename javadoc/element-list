@@ -1,0 +1,6 @@
+app
+app.auth
+app.db
+app.gui
+app.model
+app.service
